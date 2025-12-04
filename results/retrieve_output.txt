@@ -1,0 +1,15 @@
+--- RANK 1 (score=4.9933) ---
+Technion - Israel Institute of Technology Department of Computer Science GRADUATE STUDIES IN COMPUTER GRAPHICS Applications are invited for graduate students wishing to specialize in computer graphics and related fields. Active research is being conducted in the fields of image rendering, geometric modelling and computer animation. State of the art graphics workstations (Sun, Silicon Graphics) and video equipment are available. The Technion offers full scholarship support (tuition and assistantships) for suitable candidates. For more information contact
+
+--- RANK 2 (score=3.5719) ---
+Within the next several months I'll be looking for a job in computer graphics software. I'm in need of info on graphics software companies. I've checked the FAQ, the resource list, and siggraph.org, haven't found anything. The last Computer Graphics Career Handbook that I'm aware of, was published in 1991. It has a list of 40 companies in it, but no tremendously specific information on any of them. Can people please steer me towards more current and in-depth informational resources? Thanks. I'll post a summary if there's interest. Brandon
+
+--- RANK 3 (score=2.9710) ---
+molecules has evolved from an esoteric academic subject into a international industry. Computer graphics has played a decisive role in this transformation by allowing chemists to build, visualize and interact with complex geometrical objects. While computer scientists are conversant in the language of their own discipline, they are often unfamiliar with the terminology, simulation techniques and practical needs of research chemists. Similarly, chemists are often unfamiliar with the latest paradigms and technological advances in graphical computing. This interdisciplinary course is intended to bridge the gap between computer science and chemistry and to equip chemistry researchers who wish to be more than just casual users of prepackaged graphics software. Although this is not intended to b
+
+--- RANK 4 (score=1.8134) ---
+EUROPEAN COMPUTER RESEARCH CENTRE Research Positions in 3D Graphics ECRC is currently expanding its research staff in three-dimensional graphics. We are looking for highly qualified researchers with a PhD in computer science and a proven ability to conduct highly innovative research. Preference will be given to candidates who have strong experience in developing and implementing algorithms for three-dimensional graphics, visualization and user interaction. We presently have positions available for both experienced researchers and recent graduates. Candidates with especially strong backgrounds may be considered for positions as visiting scientists or for Ph.D. student research positions. The European Computer-Industry Research Centre is located in Munich, Germany with English as the working
+
+--- RANK 5 (score=1.0994) ---
+I'm currently looking for information about different graphics formats, especially PPM, PCX BMP and perhaps GIF. Does anyone know if there exist any files at some site that describes these formats ??? Thanks !
+
